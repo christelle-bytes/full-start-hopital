@@ -1,0 +1,16 @@
+[
+  {
+    "id": "pat-1773066311332",
+    "firstName": "Jean",
+    "lastName": "Dupont",
+    "age": 45,
+    "gender": "Homme",
+    "phone": "0612345678",
+    "bloodGroup": "A+",
+    "status": "Consultation",
+    "appointmentStatus": "en attente",
+    "doctorId": "doc-001",
+    "roomId": null,
+    "createdAt": "2026-03-09T14:25:11.332Z"
+  }
+]

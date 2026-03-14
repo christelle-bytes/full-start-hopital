@@ -1,0 +1,16 @@
+[
+  {
+    "id": "admin-001",
+    "username": "admin",
+    "password": "123",
+    "name": "Administrateur Principal",
+    "role": "admin"
+  },
+  {
+    "id": "doc-001",
+    "username": "doctor",
+    "password": "123",
+    "name": "Dr. Jean Smith",
+    "role": "doctor"
+  }
+]

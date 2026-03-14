@@ -1,0 +1,11 @@
+[
+  {
+    "id": "doc-1773066116262",
+    "name": "Dr. Martin Dupont",
+    "speciality": "Cardiologie",
+    "phone": "0612345678",
+    "email": "martin.dupont@hopital.fr",
+    "status": "dispo",
+    "createdAt": "2026-03-09T14:21:56.263Z"
+  }
+]
